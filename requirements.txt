@@ -1,0 +1,22 @@
+# Image processing
+Pillow==10.0.1
+opencv-python==4.8.1.78
+numpy==1.27.4
+
+# OCR
+pytesseract==0.3.10
+paddleocr==2.7.0.1
+
+# Layout detection
+layoutparser==0.3.6
+
+# Language detection
+langdetect==1.0.9
+
+# Transformers and caption generation
+torch==2.1.0
+transformers==4.40.0
+sentencepiece==0.1.99
+
+# Table-to-text / text generation
+torchvision==0.17.1
